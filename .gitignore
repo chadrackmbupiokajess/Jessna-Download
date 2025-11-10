@@ -1,0 +1,22 @@
+# Fichier de cookies personnel - NE PAS PARTAGER
+cookies.txt
+
+# Fichiers de cache et compilés Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dossiers de PyInstaller
+/build/
+/dist/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+.env/
+
+# Fichiers de configuration de l'IDE (optionnel)
+.idea/
+.vscode/

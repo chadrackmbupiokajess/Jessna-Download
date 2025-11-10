@@ -1,0 +1,34 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL (CLUF) pour Jessna Downloader
+
+VEUILLEZ LIRE ATTENTIVEMENT LES TERMES ET CONDITIONS SUIVANTS AVANT D'INSTALLER OU D'UTILISER CE LOGICIEL.
+
+Ce Contrat de Licence Utilisateur Final ("CLUF") est un accord légal entre vous (personne physique ou morale unique) et Jessna TechLearn ("le Concédant") pour le logiciel Jessna Downloader, qui inclut le logiciel informatique et peut inclure des médias associés, des documents imprimés et une documentation "en ligne" ou électronique (le "Logiciel").
+
+En installant, copiant ou utilisant d'une autre manière le Logiciel, vous acceptez d'être lié par les termes de ce CLUF. Si vous n'acceptez pas les termes de ce CLUF, n'installez pas et n'utilisez pas le Logiciel.
+
+1. OCTROI DE LA LICENCE
+Le Concédant vous accorde une licence non exclusive et gratuite pour utiliser, copier et distribuer le Logiciel, à condition que vous ne le modifiiez pas et que vous distribuiez toutes ses composantes, y compris ce contrat de licence.
+
+2. RESTRICTIONS
+Il vous est interdit de vendre, louer, prêter ou transférer le Logiciel contre une rémunération.
+Il vous est interdit de décompiler, désassembler ou effectuer de l'ingénierie inverse sur le Logiciel.
+Vous ne pouvez pas supprimer ou masquer les avis de droit d'auteur ou de marque déposée du Concédant.
+
+3. PROPRIÉTÉ INTELLECTUELLE
+Tous les droits de titre, de propriété et de propriété intellectuelle relatifs au Logiciel sont et demeurent la propriété exclusive de Jessna TechLearn et de son représentant légal, Chadrack Mbu Jess. Le Logiciel est protégé par les lois sur le droit d'auteur et les traités internationaux sur la propriété intellectuelle.
+
+4. CLAUSE DE NON-GARANTIE
+LE LOGICIEL EST FOURNI "TEL QUEL", SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS, MAIS SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE PARTICULIER ET D'ABSENCE DE CONTREFAÇON.
+
+5. LIMITATION DE RESPONSABILITÉ
+EN AUCUN CAS, LE CONCÉDANT NE POURRA ÊTRE TENU RESPONSABLE DE TOUT DOMMAGE DIRECT, INDIRECT, ACCESSOIRE, SPÉCIAL, EXEMPLAIRE OU CONSÉCUTIF (Y COMPRIS, MAIS SANS S'Y LIMITER, LES PERTES DE DONNÉES, LES PERTES FINANCIÈRES OU L'INTERRUPTION D'ACTIVITÉ) DÉCOULANT DE L'UTILISATION OU DE L'INCAPACITÉ À UTILISER LE LOGICIEL, MÊME SI LE CONCÉDANT A ÉTÉ AVERTI DE LA POSSIBILITÉ DE TELS DOMMAGES.
+
+6. RÉSILIATION
+Sans préjudice de tous autres droits, le Concédant peut résilier ce CLUF si vous ne respectez pas ses termes et conditions. Dans ce cas, vous devez détruire toutes les copies du Logiciel.
+
+----------------------------------------------------
+Copyright (c) 2025 Jessna TechLearn (Chadrack Mbu Jess)
+Tous droits réservés.
+----------------------------------------------------
+
+En installant et en utilisant Jessna Downloader, vous reconnaissez avoir lu, compris et accepté les termes de ce contrat.
